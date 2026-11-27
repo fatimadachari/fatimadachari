@@ -1,6 +1,6 @@
 <h1 align="center">Fátima Dachari</h1>
 <p align="center">
-  Back-end Developer · C# .NET · API Security · Data Analysis
+  Software Engineer · C# .NET · ASP.NET Core · Python · Data Analysis
 </p>
 
 ---
